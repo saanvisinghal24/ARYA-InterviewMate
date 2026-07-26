@@ -24,7 +24,7 @@
 
 ARYA InterviewMate is a production-ready AI mock interview platform that simulates real technical and behavioural interviews. It uses the **Groq LLM API** (llama-3.3-70b-versatile) to generate adaptive questions, evaluate your answers across five dimensions in real time, and give you a detailed performance report with a personalised improvement plan.
 
-Built entirely by one developer — from database schema design to production deployment.
+Built entirely by one developer — from database schema design to production deployment..
 
 ---
 
